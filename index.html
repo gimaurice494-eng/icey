@@ -1,1 +1,513 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171914">
+<meta name="description" content="ICEY — Kenyan content creator, storyteller and creative personality. ICE IS OUT.">
+<title>ICEY | ICE IS OUT</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark: #171914;
+  --dark2: #22241d;
+  --cream: #eeeadd;
+  --olive: #85866a;
+  --bronze: #ad9067;
+  --muted: #a9a797;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--dark);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.nav {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.logo span { color: var(--bronze); }
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--cream); }
+
+.nav-cta {
+  border: 1px solid var(--bronze);
+  padding: 12px 20px;
+  color: var(--cream) !important;
+}
+
+.hero {
+  min-height: 720px;
+  padding: 75px 8%;
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.eyebrow {
+  color: var(--bronze);
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(65px, 9vw, 125px);
+  line-height: .94;
+  font-weight: 500;
+  letter-spacing: -4px;
+}
+
+.hero h1 em {
+  color: var(--bronze);
+  font-weight: 500;
+}
+
+.hero-description {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+  max-width: 430px;
+  margin: 30px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 25px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.btn-outline {
+  border: 1px solid #ffffff55;
+}
+
+.btn:hover { transform: translateY(-3px); }
+
+.hero-image {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  background: var(--dark2);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-label {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  background: #171914cc;
+  padding: 13px 18px;
+}
+
+.marquee {
+  border-top: 1px solid #ffffff20;
+  border-bottom: 1px solid #ffffff20;
+  padding: 23px 0;
+  text-align: center;
+  color: var(--bronze);
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  letter-spacing: 5px;
+}
+
+.section {
+  padding: 110px 8%;
+}
+
+.section-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 70px);
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.section-intro {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 560px;
+}
+
+.about {
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-image {
+  height: 490px;
+  overflow: hidden;
+  background: #d2cdbd;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about .eyebrow { color: #817052; }
+
+.about-copy {
+  color: #5e5d52;
+  line-height: 2;
+  font-size: 14px;
+  margin: 25px 0;
+}
+
+.about .section-heading { line-height: 1.1; }
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 23px;
+  margin-top: 30px;
+}
+
+.work { background: var(--dark2); }
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.work-card {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+  background: #33352b;
+}
+
+.work-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s;
+}
+
+.work-card:hover img { transform: scale(1.04); }
+
+.work-card::after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #1119);
+}
+
+.work-text {
+  position: absolute;
+  bottom: 25px;
+  left: 28px;
+  z-index: 2;
+}
+
+.work-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.work-text p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 9px;
+  color: #ddd8c9;
+  text-transform: uppercase;
+}
+
+.collab {
+  text-align: center;
+  padding: 130px 8%;
+  background: #22241d;
+}
+
+.collab .section-heading { max-width: 750px; margin: 0 auto 25px; }
+
+.collab .section-intro { margin: 0 auto 35px; }
+
+.collab .btn { margin-top: 10px; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.socials a {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.socials a:hover { color: var(--bronze); }
+
+footer {
+  padding: 40px 8%;
+  border-top: 1px solid #ffffff20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--cream);
+  letter-spacing: 3px;
+}
+
+@media(max-width: 800px) {
+  .nav { padding: 0 6%; height: 75px; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 9px; letter-spacing: 1px; }
+  .nav-cta { display: none; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+    gap: 40px;
+  }
+
+  .hero-image { height: 470px; }
+  .hero h1 { font-size: 78px; }
+
+  .section { padding: 80px 7%; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-image { height: 400px; }
+  .work-grid { grid-template-columns: 1fr; }
+  .work-card { height: 350px; }
+  .collab { padding: 90px 7%; }
+  footer { flex-direction: column; text-align: center; }
+}
+
+@media(max-width: 430px) {
+  .nav-links { gap: 11px; }
+  .nav-links a { font-size: 8px; }
+  .hero h1 { font-size: 65px; }
+  .hero-image { height: 400px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+  <a href="#" class="logo">ICEY<span>.</span></a>
+
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a class="nav-cta nav-links" href="#contact">Let's Connect</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div>
+    <p class="eyebrow">Creator · Storyteller · Personality</p>
+
+    <h1>THE FACE.<br>THE <em>VOICE.</em><br>THE VISION.</h1>
+
+    <p class="hero-description">
+      Creating conversations, capturing moments and turning everyday
+      experiences into stories worth watching.
+      This is ICEY. Welcome to my world.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#work" class="btn btn-primary">Explore my world</a>
+      <a href="https://www.instagram.com/justmaurice_7?avpt=MXV6Y3g1MGF5bGxtbw==" target="_blank" rel="noopener" class="btn btn-outline">Follow ICEY ↗</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="icef.jpeg" alt="ICEY portrait">
+    <div class="image-label">ICE IS OUT 🧊</div>
+  </div>
+</section>
+
+<div class="marquee">
+  ICE IS OUT &nbsp; ✳ &nbsp; NO LIMITS &nbsp; ✳ &nbsp; JUST GETTING STARTED
+</div>
+
+<section class="section about" id="about">
+  <div class="about-grid">
+
+    <div class="about-image">
+      <img src="icem.jpeg" alt="ICEY">
+    </div>
+
+    <div>
+      <p class="eyebrow">01 / The person behind the brand</p>
+      <h2 class="section-heading">More than just a camera.</h2>
+
+      <p class="about-copy">
+        I'm Maurice Gift Malenya, known as ICEY.
+        A content creator driven by curiosity, creativity and the
+        power of human connection.
+      </p>
+
+      <p class="about-copy">
+        From campus conversations and street interviews to
+        spontaneous moments, I create content that brings
+        people together, sparks reactions and tells real stories.
+      </p>
+
+      <p class="about-copy">
+        ICEY is more than a username. It's an identity,
+        a creative journey and a brand still evolving.
+      </p>
+
+      <div class="signature">ICE IS OUT 🧊</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section work" id="work">
+  <p class="eyebrow">02 / What I create</p>
+  <h2 class="section-heading">My creative world.</h2>
+  <p class="section-intro">
+    Different moments. Different perspectives.
+    One creative identity.
+  </p>
+
+  <div class="work-grid">
+
+    <article class="work-card">
+      <img src="ices.jpeg" alt="Street interviews">
+      <div class="work-text">
+        <h3>Street Conversations</h3>
+        <p>Real people. Real reactions.</p>
+      </div>
+    </article>
+
+    <article class="work-card">
+      <img src="icef.jpeg" alt="Creator content">
+      <div class="work-text">
+        <h3>Digital Storytelling</h3>
+        <p>Ideas brought to life.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="collab" id="contact">
+  <p class="eyebrow">03 / Let's create something</p>
+
+  <h2 class="section-heading">Good ideas deserve great collaborations.</h2>
+
+  <p class="section-intro">
+    Open to creative partnerships, brand collaborations,
+    campaigns and opportunities that make sense.
+  </p>
+
+  <a href="mailto:ices7n@gmail.com" class="btn btn-primary">
+    Work with ICEY ↗
+  </a>
+
+  <div class="socials">
+    <a href="https://www.instagram.com/justmaurice_7?avpt=MXV6Y3g1MGF5bGxtbw==" target="_blank" rel="noopener">Instagram ↗</a>
+
+    <a href="https://www.tiktok.com/@mauricegift" target="_blank" rel="noopener">TikTok ↗</a>
+
+    <a href="mailto:ices7n@gmail.com">Email ↗</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-logo">ICEY.</div>
+  <p>© 2026 ICEY. ALL RIGHTS RESERVED.</p>
+  <p>ICE IS OUT 🧊</p>
+</footer>
+
+</body>
+</html>
+
