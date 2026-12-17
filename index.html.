@@ -555,21 +555,27 @@ footer p, footer a {
       <p class="section-note">Follow the journey. Be part of the conversation.</p>
     </div>
 
-    <div class="social-list">
-      <!-- Replace # with your exact profile links -->
-      <a href="#" class="social-link" target="_blank" rel="noopener">
-        <h3>Instagram ↗</h3>
-        <span>Visual stories & everyday moments</span>
-      </a>
-      <a href="#" class="social-link" target="_blank" rel="noopener">
-        <h3>TikTok ↗</h3>
-        <span>Entertainment & conversations</span>
-      </a>
-      <a href="#" class="social-link" target="_blank" rel="noopener">
-        <h3>YouTube ↗</h3>
-        <span>Long-form creative experiences</span>
-      </a>
-    </div>
+    
+<div class="social-list">
+  <a href="https://www.instagram.com/justmaurice_7/"
+     class="social-link" target="_blank" rel="noopener">
+    <h3>Instagram ↗</h3>
+    <span>@justmaurice_7 · Visual stories</span>
+  </a>
+
+  <a href="https://www.tiktok.com/@mauricegift0"
+     class="social-link" target="_blank" rel="noopener">
+    <h3>TikTok ↗</h3>
+    <span>@mauricegift0 · Entertainment & conversations</span>
+  </a>
+
+  <a href="https://youtube.com/@justmaurice-f2r"
+     class="social-link" target="_blank" rel="noopener">
+    <h3>YouTube ↗</h3>
+    <span>@justmaurice-f2r · Video experiences</span>
+  </a>
+</div>
+
   </section>
 
   <section class="contact" id="contact">
